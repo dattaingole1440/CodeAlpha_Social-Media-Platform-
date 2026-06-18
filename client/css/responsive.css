@@ -1,0 +1,176 @@
+/**
+ * ConnectHub — Responsive Styles
+ * Media queries for tablet and mobile breakpoints.
+ */
+
+/* ===== Tablet (max-width: 1024px) ===== */
+@media (max-width: 1024px) {
+  .widget-column {
+    display: none;
+  }
+
+  .main-content {
+    justify-content: center;
+  }
+
+  .feed-column {
+    max-width: 100%;
+  }
+}
+
+/* ===== Small Tablet / Large Mobile (max-width: 768px) ===== */
+@media (max-width: 768px) {
+  :root {
+    --sidebar-width: 0px;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    z-index: 200;
+    width: 280px;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .mobile-nav {
+    display: block;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .feed-column {
+    border-left: none;
+    border-right: none;
+  }
+
+  .feed-header {
+    padding-left: 60px;
+  }
+
+  /* Add bottom padding for mobile nav */
+  .feed-column {
+    padding-bottom: 72px;
+  }
+
+  /* Profile adjustments */
+  .profile-cover {
+    height: 150px;
+  }
+
+  .profile-header-actions {
+    position: static;
+    margin-top: var(--space-3);
+  }
+
+  .profile-stats {
+    gap: var(--space-4);
+  }
+
+  /* Admin grid */
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: var(--space-4);
+  }
+
+  /* Table scroll */
+  .admin-table-container {
+    overflow-x: auto;
+    padding: var(--space-4);
+  }
+
+  .admin-table {
+    min-width: 600px;
+  }
+
+  /* Auth page */
+  .auth-card {
+    padding: var(--space-6);
+  }
+
+  /* Modal */
+  .modal {
+    max-width: 100%;
+    border-radius: var(--radius-xl);
+    margin: var(--space-4);
+  }
+}
+
+/* ===== Mobile (max-width: 480px) ===== */
+@media (max-width: 480px) {
+  .post-card {
+    padding: var(--space-4);
+  }
+
+  .create-post {
+    padding: var(--space-4);
+  }
+
+  .comment-item {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .comment-input-container {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .profile-info {
+    padding: 0 var(--space-4) var(--space-4);
+  }
+
+  .profile-name {
+    font-size: var(--font-xl);
+  }
+
+  .profile-details {
+    gap: var(--space-3);
+  }
+
+  .settings-section {
+    padding: var(--space-4);
+  }
+
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .notification-item {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .search-bar {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .auth-container {
+    max-width: 100%;
+  }
+
+  .auth-card {
+    padding: var(--space-5);
+    border-radius: var(--radius-xl);
+  }
+
+  .feed-header {
+    padding: var(--space-3) var(--space-4);
+    padding-left: 56px;
+  }
+
+  .toast-container {
+    left: var(--space-4);
+    right: var(--space-4);
+    top: var(--space-4);
+  }
+
+  .toast {
+    min-width: auto;
+    width: 100%;
+  }
+}

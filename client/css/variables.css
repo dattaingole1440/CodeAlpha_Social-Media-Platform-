@@ -1,0 +1,154 @@
+/**
+ * ConnectHub — CSS Design Tokens & Theme Variables
+ * Central design system with dark/light theme support.
+ */
+
+/* ===== Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ===== Root Variables (Dark Theme Default) ===== */
+:root {
+  /* Primary Colors */
+  --primary: hsl(235, 82%, 60%);
+  --primary-hover: hsl(235, 82%, 55%);
+  --primary-light: hsl(235, 82%, 92%);
+  --primary-dark: hsl(235, 82%, 45%);
+  --primary-rgb: 67, 76, 204;
+
+  /* Accent Colors */
+  --accent: hsl(340, 82%, 60%);
+  --accent-hover: hsl(340, 82%, 55%);
+  --accent-light: hsl(340, 82%, 92%);
+
+  /* Success, Warning, Error */
+  --success: hsl(152, 68%, 46%);
+  --success-light: hsl(152, 68%, 92%);
+  --warning: hsl(38, 92%, 55%);
+  --warning-light: hsl(38, 92%, 92%);
+  --error: hsl(0, 72%, 56%);
+  --error-light: hsl(0, 72%, 92%);
+
+  /* Neutral Colors */
+  --white: #ffffff;
+  --black: #000000;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-xs: 0.75rem;
+  --font-sm: 0.8125rem;
+  --font-base: 0.9375rem;
+  --font-md: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.25rem;
+  --font-2xl: 1.5rem;
+  --font-3xl: 1.875rem;
+  --font-4xl: 2.25rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Border Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.2);
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow: 0.4s ease;
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --navbar-height: 64px;
+  --widget-width: 320px;
+  --content-max-width: 640px;
+}
+
+/* ===== Dark Theme (Default) ===== */
+[data-theme="dark"], :root {
+  --bg-primary: hsl(230, 25%, 8%);
+  --bg-secondary: hsl(230, 22%, 11%);
+  --bg-tertiary: hsl(230, 20%, 14%);
+  --bg-elevated: hsl(230, 20%, 16%);
+  --bg-hover: hsl(230, 20%, 18%);
+  --bg-active: hsl(230, 20%, 20%);
+
+  --border-color: hsl(230, 15%, 20%);
+  --border-light: hsl(230, 15%, 16%);
+
+  --text-primary: hsl(220, 20%, 95%);
+  --text-secondary: hsl(220, 15%, 65%);
+  --text-tertiary: hsl(220, 10%, 50%);
+  --text-inverse: hsl(230, 25%, 8%);
+
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  --overlay: rgba(0, 0, 0, 0.6);
+
+  --scrollbar-track: hsl(230, 20%, 12%);
+  --scrollbar-thumb: hsl(230, 15%, 25%);
+
+  --input-bg: hsl(230, 22%, 13%);
+  --input-border: hsl(230, 15%, 22%);
+  --input-focus: var(--primary);
+
+  --card-bg: hsl(230, 22%, 12%);
+  --card-hover: hsl(230, 22%, 14%);
+}
+
+/* ===== Light Theme ===== */
+[data-theme="light"] {
+  --bg-primary: hsl(220, 20%, 97%);
+  --bg-secondary: hsl(0, 0%, 100%);
+  --bg-tertiary: hsl(220, 14%, 94%);
+  --bg-elevated: hsl(0, 0%, 100%);
+  --bg-hover: hsl(220, 14%, 92%);
+  --bg-active: hsl(220, 14%, 89%);
+
+  --border-color: hsl(220, 13%, 88%);
+  --border-light: hsl(220, 13%, 92%);
+
+  --text-primary: hsl(230, 25%, 12%);
+  --text-secondary: hsl(220, 10%, 44%);
+  --text-tertiary: hsl(220, 8%, 60%);
+  --text-inverse: hsl(220, 20%, 97%);
+
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.06);
+
+  --overlay: rgba(0, 0, 0, 0.4);
+
+  --scrollbar-track: hsl(220, 14%, 94%);
+  --scrollbar-thumb: hsl(220, 10%, 78%);
+
+  --input-bg: hsl(0, 0%, 100%);
+  --input-border: hsl(220, 13%, 85%);
+  --input-focus: var(--primary);
+
+  --card-bg: hsl(0, 0%, 100%);
+  --card-hover: hsl(220, 14%, 97%);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.12);
+}
